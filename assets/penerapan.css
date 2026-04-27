@@ -1,0 +1,281 @@
+﻿/* Reset dasar */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #f8f9fa;
+  color: #333;
+  min-height: 100vh;
+}
+
+/* Header dengan navigasi */
+.header-nav {
+  background: #fff;
+  padding: 15px 30px;
+  border-bottom: 1px solid #eee;
+  position: relative;
+  z-index: 2;
+}
+
+.header-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  max-width: 1400px;
+  margin: 0 auto;
+}
+
+.header-left {
+  display: flex;
+  align-items: center;
+}
+
+.logo-container {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.school-logo {
+  width: 45px;
+  height: 45px;
+  object-fit: contain;
+  flex-shrink: 0;
+}
+
+.app-name {
+  color: #2aa7e2;
+  font-size: 28px;
+  font-weight: 700;
+}
+
+.header-right .signup-text {
+  font-size: 14px;
+  color: #666;
+}
+
+.header-right .signup-link {
+  font-size: 14px;
+  color: #2aa7e2;
+  text-decoration: none;
+  font-weight: 700;
+  transition: color 0.3s;
+}
+
+.header-right .signup-link:hover {
+  color: #1d8fc9;
+  text-decoration: underline;
+}
+
+/* Layout login split 50:50 */
+.login-container {
+  min-height: calc(100vh - 80px);
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+}
+
+.login-visual {
+  position: relative;
+  background: url("../assets/background.png") no-repeat center center;
+  background-size: cover;
+}
+
+.login-visual::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: rgba(13, 28, 44, 0.7);
+}
+
+.visual-overlay {
+  position: relative;
+  z-index: 1;
+  height: 100%;
+  color: #fff;
+  padding: 48px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.visual-overlay h2 {
+  font-size: 34px;
+  margin-bottom: 10px;
+}
+
+.visual-overlay p {
+  max-width: 460px;
+  line-height: 1.7;
+  font-size: 16px;
+}
+
+.login-panel {
+  background: #f4f8fd;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 24px;
+}
+
+.login-form {
+  width: 100%;
+  max-width: 430px;
+  background: white;
+  padding: 30px;
+  border-radius: 10px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+}
+
+/* Form elements */
+.form-group {
+  margin-bottom: 20px;
+}
+
+.form-label {
+  display: block;
+  margin-bottom: 8px;
+  font-size: 14px;
+  color: #555;
+  font-weight: 500;
+}
+
+.form-control {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #ddd;
+  border-radius: 5px;
+  font-size: 16px;
+  transition: border-color 0.3s;
+  background-color: #f0f4f8;
+}
+
+.form-control:focus {
+  outline: none;
+  border-color: #2aa7e2;
+  background-color: #fff;
+  box-shadow: 0 0 5px rgba(42, 167, 226, 0.3);
+}
+
+.input-wrapper {
+  position: relative;
+  width: 100%;
+}
+
+.toggle-password {
+  position: absolute;
+  right: 12px;
+  top: 50%;
+  transform: translateY(-50%);
+  cursor: pointer;
+  color: #888;
+  font-size: 16px;
+  transition: color 0.3s;
+}
+
+.toggle-password:hover {
+  color: #2aa7e2;
+}
+
+.btn-login {
+  width: 100%;
+  padding: 12px;
+  background: #2aa7e2;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  font-size: 16px;
+  cursor: pointer;
+  transition: background 0.3s;
+  font-weight: 600;
+}
+
+.btn-login:hover {
+  background: #1d8fc9;
+}
+
+.forgot-password {
+  text-align: right;
+  margin: 10px 0;
+}
+
+.forgot-password a {
+  color: #2aa7e2;
+  text-decoration: none;
+  font-size: 14px;
+}
+
+/* Alert message */
+.alert {
+  background: #e44e4e;
+  color: white;
+  padding: 12px;
+  text-align: center;
+  border: 1px solid #b32929;
+  border-radius: 4px;
+  margin-bottom: 20px;
+  font-size: 14px;
+}
+
+.alert.warning {
+  background: #fff9e6;
+  color: #8a6d0f;
+  border: 1px solid #f1c40f;
+}
+
+.blocked-form {
+  display: flex;
+  justify-content: center;
+  margin-bottom: 20px;
+}
+
+/* Alert success untuk registrasi */
+.alert-success {
+  background-color: #d4edda;
+  color: #155724;
+  padding: 12px;
+  text-align: center;
+  border: 1px solid #c3e6cb;
+  border-radius: 4px;
+  margin-bottom: 20px;
+  font-size: 14px;
+}
+
+/* Required field marker */
+.required {
+  color: #dc3545;
+}
+
+@media (max-width: 900px) {
+  .header-nav {
+    padding: 15px 20px;
+  }
+
+  .logo-container {
+    gap: 10px;
+  }
+
+  .school-logo {
+    width: 40px;
+    height: 40px;
+  }
+
+  .login-container {
+    grid-template-columns: 1fr;
+  }
+
+  .login-visual {
+    min-height: 220px;
+  }
+
+  .visual-overlay {
+    padding: 24px;
+  }
+
+  .visual-overlay h2 {
+    font-size: 26px;
+  }
+}
